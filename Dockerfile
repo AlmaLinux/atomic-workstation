@@ -7,7 +7,7 @@ COPY files/scripts /build_files/
 COPY *.pub /keys/
 
 # Base Image
-FROM quay.io/almalinuxorg/atomic-desktop-gnome:10@sha256:0f4f456d38a173cd0fbd0c4a31818ddab147d74d6aab3b7270ba07ef659ba312
+FROM quay.io/almalinuxorg/atomic-desktop-gnome:10@sha256:ec62feb2ed92550480859ed8c91e90f36366d292f252958011b97060cbd6672b
 
 ARG IMAGE_NAME
 ARG IMAGE_REGISTRY
